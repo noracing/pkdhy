@@ -1,0 +1,265 @@
+/* ==========================================
+   RESPONSIVE.CSS
+   Mobile First
+========================================== */
+
+/* Large Desktop */
+@media (max-width:1400px){
+
+.container{
+max-width:1200px;
+}
+
+.hero h1{
+font-size:54px;
+}
+
+}
+
+/* Laptop */
+@media (max-width:1200px){
+
+.hero h1{
+font-size:46px;
+}
+
+.hero img{
+max-width:90%;
+}
+
+.section-title h2{
+font-size:38px;
+}
+
+}
+
+/* Tablet */
+@media (max-width:992px){
+
+.header{
+background:#fff;
+}
+
+.navbar-brand{
+font-size:26px;
+}
+
+.nav-link{
+margin-left:0;
+padding:12px 0;
+}
+
+.hero{
+padding-top:130px;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+margin:auto;
+margin-bottom:30px;
+}
+
+.hero-btn{
+justify-content:center;
+}
+
+.hero img{
+margin-top:40px;
+max-width:80%;
+}
+
+#gioithieu{
+text-align:center;
+}
+
+#gioithieu img{
+margin-bottom:40px;
+}
+
+.feature-card,
+.step-card,
+.review-card,
+.vaccine-card{
+margin-bottom:25px;
+}
+
+.statistics h2{
+font-size:38px;
+}
+
+.footer{
+text-align:center;
+}
+
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+section{
+padding:70px 0;
+}
+
+.hero{
+padding-top:110px;
+padding-bottom:60px;
+}
+
+.hero h1{
+font-size:32px;
+line-height:1.4;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.hero-btn{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.hero-btn .btn{
+width:100%;
+}
+
+.hero img{
+margin-top:40px;
+max-width:100%;
+}
+
+.section-title h2{
+font-size:28px;
+}
+
+.feature-card,
+.vaccine-card,
+.step-card,
+.review-card,
+.booking-form{
+
+padding:24px;
+
+}
+
+.doctor-card img{
+
+height:260px;
+
+object-fit:cover;
+
+}
+
+.statistics{
+
+padding:60px 0;
+
+}
+
+.statistics h2{
+
+font-size:30px;
+
+}
+
+.cta-section{
+
+padding:60px 25px;
+
+text-align:center;
+
+}
+
+.footer{
+
+padding:50px 0;
+
+}
+
+.floating-call,
+.floating-zalo{
+
+width:55px;
+height:55px;
+right:15px;
+
+}
+
+}
+
+/* Small Mobile */
+@media (max-width:576px){
+
+.hero h1{
+
+font-size:28px;
+
+}
+
+.section-title h2{
+
+font-size:24px;
+
+}
+
+.navbar-brand{
+
+font-size:22px;
+
+}
+
+.hero-info .col-4{
+
+margin-bottom:20px;
+
+}
+
+.booking-form{
+
+padding:20px;
+
+}
+
+.btn{
+
+font-size:15px;
+
+padding:12px 20px;
+
+}
+
+}
+
+/* Extra Small */
+@media (max-width:400px){
+
+.hero h1{
+
+font-size:24px;
+
+}
+
+.hero p{
+
+font-size:15px;
+
+}
+
+.statistics h2{
+
+font-size:26px;
+
+}
+
+.footer h4{
+
+font-size:20px;
+
+}
+
+}
